@@ -1,0 +1,76 @@
+/* General Layout Settings */
+body {
+    background-color: #d1d9e6; /* The light blue background color */
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    padding: 20px;
+}
+
+/* Styling the Welcome Section (class="me") */
+.me {
+    background-color: #ffffff; /* White background for clarity */
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.me h2 {
+    color: #4a627d; /* Muted blue-grey for headings */
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.me p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* Emphasis for Numbers */
+.me strong {
+    color: #2c3e50;
+    font-size: 22px;
+}
+
+/* Styling the Video Section (class="em") */
+.em {
+    background-color: #708fb0; /* Darker blue color */
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+}
+
+.em h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Video Frame Styling */
+video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #4a627d;
+    font-weight: bold;
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #708fb0;
+    margin-bottom: 15px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
